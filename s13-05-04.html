@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="action_submit()">
+        <input type="submit" value="return" onclick="action_click(event)">
+    </form>
+    <script>
+        function action_submit(){
+            event.preventDefault;
+        }
+
+        function action_click(event){
+            window.history.back();
+        }
+    </script>
+</body>
+</html>
